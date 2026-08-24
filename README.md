@@ -1,2 +1,2 @@
 # Die-Physik-der-Weltwirtschaft
-Die Gesetze des Buchs "Die Physik der Weltwirtschaft" angewendet aufden Hormus Konflikt 2026
+Die 12 Gesetze des Buchs "Die Physik der Weltwirtschaft" angewendet auf den Hormus Konflikt 2026
